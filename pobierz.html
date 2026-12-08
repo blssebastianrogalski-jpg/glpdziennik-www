@@ -1,26 +1,79 @@
 <!doctype html>
 <html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pobierz GLP Dziennik na Androida</title><meta name="description" content="Instrukcja instalacji GLP Dziennika na telefonie z Androidem."><meta name="theme-color" content="#1C1030">
+<title>Pobierz GLP Dziennik — Android i iPhone (iOS)</title><meta name="description" content="Instrukcja uruchomienia GLP Dziennika na Androidzie (APK) oraz na iPhonie (wersja webowa PWA w Safari)."><meta name="theme-color" content="#1C1030">
 <link rel="icon" href="/img/favicon.png"><link rel="preload" href="/fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/style.css"></head><body>
+<link rel="stylesheet" href="/style.css">
+<style>
+  .platform-switch{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 8px}
+  .platform-btn{padding:10px 16px;border-radius:999px;border:1px solid rgba(28,16,48,.16);background:#fff;color:#1C1030;font:inherit;font-weight:600;cursor:pointer}
+  .platform-btn.on{background:#1C1030;color:#fff;border-color:#1C1030}
+  .platform-panel{display:none;margin-top:24px}
+  .platform-panel.on{display:block}
+  .cta-group{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:18px}
+</style>
+</head><body>
 <header><div class="wrap"><a class="brand" href="/"><span class="logo"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2.5c3.6 4.4 6.5 8.2 6.5 11.6A6.5 6.5 0 0 1 5.5 14c0-3.4 2.9-7.1 6.5-11.5z"/></svg></span>GLP Dziennik</a><nav><a href="/#funkcje" class="hide-m">Funkcje</a><a href="/#kalkulator" class="hide-m">Ile do celu?</a><a href="/#cennik">Cennik</a><a class="btn small" href="/pobierz.html">Pobierz</a></nav></div></header>
 
 <main class="wrap page">
-<span class="eyebrow">Android 8.0 lub nowszy</span>
+<span class="eyebrow">Android (APK) oraz iPhone / iPad (PWA)</span>
 <h1>Pobierz <span class="grad-text">GLP Dziennik</span></h1>
-<p class="lead">Instalacja zajmuje około 2 minut. Pierwsze 7 dni za darmo.</p>
-<p><a class="btn" href="https://github.com/blssebastianrogalski-jpg/glpdziennik-www/releases/latest/download/glp-dziennik.apk">Pobierz plik instalacyjny (APK)</a></p>
-<h2 style="margin-top:40px">Krok po kroku</h2>
-<ol class="steps">
-<li>Otwórz tę stronę <b>na telefonie</b> i stuknij przycisk powyżej. Pobieranie może zająć chwilę.</li>
-<li>Gdy pobieranie się skończy, stuknij powiadomienie albo otwórz plik <b>glp-dziennik.apk</b> w folderze Pobrane.</li>
-<li>Android zapyta o zgodę na instalowanie z tego źródła (np. z Chrome). Stuknij <b>Ustawienia</b>, włącz <b>Zezwalaj z tego źródła</b> i wróć.</li>
-<li>Stuknij <b>Zainstaluj</b>. Jeśli Google Play Protect ostrzeże o nieznanej aplikacji, wybierz <b>Zainstaluj mimo to</b>: aplikacja nie pochodzi ze sklepu, dlatego Android jej nie zna.</li>
-<li>Otwórz aplikację, załóż konto i przejdź krótką konfigurację.</li>
-</ol>
-<div class="note">Masz kod z grupy? Wpisz go na pierwszym ekranie konfiguracji.</div>
-<p class="small" style="margin-top:20px">Plik instalacyjny pobieraj tylko z tej strony. Kolejne wersje aplikacja pobiera sama.</p>
+<p class="lead">Uruchomienie zajmuje około 2 minut. Pierwsze 7 dni za darmo.</p>
+
+<div class="platform-switch" role="tablist" aria-label="Wybierz system">
+  <button class="platform-btn on" type="button" data-target="panel-android">Android (plik APK)</button>
+  <button class="platform-btn" type="button" data-target="panel-ios">iPhone / iPad (iOS · PWA)</button>
+</div>
+
+<div class="platform-panel on" id="panel-android">
+  <div class="cta-group">
+    <a class="btn" href="https://github.com/blssebastianrogalski-jpg/glpdziennik-www/releases/latest/download/glp-dziennik.apk">Pobierz plik instalacyjny (APK)</a>
+  </div>
+  <h2 style="margin-top:36px">Krok po kroku — Android 8.0 lub nowszy</h2>
+  <ol class="steps">
+    <li>Otwórz tę stronę <b>na telefonie</b> i stuknij przycisk powyżej. Pobieranie może zająć chwilę.</li>
+    <li>Gdy pobieranie się skończy, stuknij powiadomienie albo otwórz plik <b>glp-dziennik.apk</b> w folderze Pobrane.</li>
+    <li>Android zapyta o zgodę na instalowanie z tego źródła (np. z Chrome). Stuknij <b>Ustawienia</b>, włącz <b>Zezwalaj z tego źródła</b> i wróć.</li>
+    <li>Stuknij <b>Zainstaluj</b>. Jeśli Google Play Protect ostrzeże o nieznanej aplikacji, wybierz <b>Zainstaluj mimo to</b>: aplikacja nie pochodzi ze sklepu, dlatego Android jej nie zna.</li>
+    <li>Otwórz aplikację, załóż konto i przejdź krótką konfigurację.</li>
+  </ol>
+  <p class="small" style="margin-top:20px">Plik instalacyjny pobieraj tylko z tej strony. Kolejne wersje aplikacja pobiera sama.</p>
+</div>
+
+<div class="platform-panel" id="panel-ios">
+  <div class="cta-group">
+    <a class="btn" href="https://app.glpdziennik.pl" target="_blank" rel="noopener">Otwórz wersję na iPhone (PWA) →</a>
+  </div>
+  <h2 style="margin-top:36px">Krok po kroku — iPhone / iPad w Safari</h2>
+  <ol class="steps">
+    <li>Stuknij przycisk <b>Otwórz wersję na iPhone (PWA)</b>, aby otworzyć aplikację w przeglądarce <b>Safari</b>.</li>
+    <li>Na dolnym (lub górnym) pasku Safari stuknij ikonę <b>Udostępnij</b> (kwadrat ze strzałką w górę).</li>
+    <li>Przewiń listę i wybierz <b>Do ekranu głównego</b>, a następnie stuknij <b>Dodaj</b> w prawym górnym rogu.</li>
+    <li>Ikona <b>GLP Dziennik</b> pojawi się na ekranie głównym iPhone'a i będzie otwierać się jak osobna aplikacja.</li>
+    <li>Załóż konto i przejdź krótką konfigurację terapii.</li>
+  </ol>
+  <p class="small" style="margin-top:20px">Wersja na iOS działa jako aplikacja webowa (PWA) bez potrzeby płatnego konta w sklepie Apple. Niektóre funkcje systemowe (np. Health Connect) są dostępne tylko na Androidzie.</p>
+</div>
+
+<div class="note" style="margin-top:28px">Masz kod z grupy? Wpisz go na pierwszym ekranie konfiguracji.</div>
 </main>
+
 <footer><div class="wrap"><div>© 2026 GLP Dziennik · Sebastian Rogalski · <a href="mailto:kontakt@glpdziennik.pl">kontakt@glpdziennik.pl</a><br>Aplikacja zapisuje dane wpisane przez użytkownika i nie zastępuje lekarza.</div>
 <div><a href="/regulamin.html">Regulamin</a> · <a href="/prywatnosc.html">Polityka prywatności</a></div></div></footer>
-<script src="/site.js"></script></body></html>
+<script src="/site.js"></script>
+<script>
+(function(){
+  var btns = document.querySelectorAll('.platform-btn');
+  var panels = document.querySelectorAll('.platform-panel');
+  btns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var targetId = btn.getAttribute('data-target');
+      btns.forEach(function(b){ b.classList.toggle('on', b === btn); });
+      panels.forEach(function(p){ p.classList.toggle('on', p.id === targetId); });
+    });
+  });
+  if (window.location.hash === '#ios') {
+    var iosBtn = document.querySelector('.platform-btn[data-target="panel-ios"]');
+    if (iosBtn) iosBtn.click();
+  }
+})();
+</script></body></html>
